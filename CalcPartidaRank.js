@@ -3,27 +3,27 @@ let rank = rankMatch(151, 50);
 if (rank <= 10){
     rankLevel = "Ferro";
 }
-else if (rank <= 20){
+    else if (rank <= 20){
     rankLevel = "Bronze";
 }
 
-else if (rank <= 50){
+    else if (rank <= 50){
     rankLevel = "Prata";
 }
 
-else if (rank <= 80){
+    else if (rank <= 80){
     rankLevel = "Ouro";
 }
 
-else if (rank <= 90){
+    else if (rank <= 90){
     rankLevel = "Diamante";
 }
 
-else if (rank <= 100){
+    else if (rank <= 100){
     rankLevel = "Lendário";
 }
 
-else{
+    else{
     rankLevel = "Imortal";
 }
 
