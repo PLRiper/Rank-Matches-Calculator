@@ -1,4 +1,6 @@
-let rank = rankMatch(151, 50);
+let rank = rankMatch(wins, losses);
+let wins = 151;
+let losses = 50;
 
 if (rank <= 10){
     rankLevel = "Ferro";
